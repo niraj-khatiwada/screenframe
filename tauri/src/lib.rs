@@ -1,4 +1,5 @@
 pub mod commands;
+pub mod core;
 pub mod db;
 pub mod domain;
 pub mod utils;
@@ -31,6 +32,8 @@ pub fn run() {
                 migration_dir: migration_dir,
             };
             app.manage(app_state);
+
+            core::recorder::Recorder::start_recording().unwrap_or_else(|err| panic!("{}", err));
 
             Ok(())
         })

@@ -37,6 +37,7 @@
     "Elysia",
     "heroui",
     "jsonwebtoken",
+    "scap",
     "screenframe",
     "sqlparser",
     "sqlx",

@@ -43,3 +43,4 @@ keyring = { version = "3.6.3", features = [
     "sync-secret-service",
 ] }
 scap = "0.0.8"
+ffmpeg-next = "8.0.0"
